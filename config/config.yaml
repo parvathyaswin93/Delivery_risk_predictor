@@ -1,0 +1,62 @@
+artifacts_root: artifacts
+
+data_ingestion:
+  root_dir: artifacts/data_ingestion
+  source_url: https://drive.google.com/file/d/12vLIyGLsgL_GKRoLOekJT2vsCBxdsOIS/view?usp=drive_link  
+  local_data_file: artifacts/data_ingestion/data.csv
+  
+#artifacts_root: artifacts
+#eda:
+ # root_dir: artifacts/eda
+  #dataset_path: data/raw/data.csv
+  #report_path: reports/eda_report.html
+  #plots_dir: reports/plots
+
+
+
+#eda:
+ # dataset_path: data/raw/data.csv   # path to your input dataset
+  #reports_dir: artifacts/reports/eda   # folder where summary/report files will be saved
+#  plots_dir: artifacts/reports/eda/plots  # folder where plots will be stored
+ # summary_file: artifacts/reports/eda/summary.txt  # optional: basic summary output file
+  #artifacts_root: artifacts
+
+eda:
+  root_dir: artifacts/eda              # base folder for EDA stage
+  data_file: artifacts/data_ingestion/data.csv   # path to dataset
+  reports_dir: artifacts/eda/reports   # folder for reports
+  plots_dir: artifacts/eda/plots       # folder for plots
+  
+
+
+# root_dir: artifacts/data_preprocessing
+ # raw_data_path: artifacts/data_ingestion/raw_data.csv
+  #processed_data_path: artifacts/data_preprocessing/processed_data.csv
+  #pickle_save: artifacts/data_preprocessing/processed
+
+
+data_preprocessing:
+  root_dir: artifacts/data_preprocessing
+  raw_data_path: artifacts/data_ingestion/data.csv
+  #processed_data_path: artifacts/data_preprocessing/data.csv
+  pickle_save: artifacts/data_preprocessing/pickle
+
+model_trainer:
+  root_dir: artifacts/model_trainer
+  train_data_path: artifacts/data_preprocessing/X_train.npy
+  test_data_path: artifacts/data_preprocessing/X_test.npy
+  model_name: model.pkl
+
+
+
+
+
+
+
+
+
+
+
+
+
+
